@@ -8,6 +8,6 @@ Some help:
 
 ### Install instructions:
 - Download latest MaxQuant version: https://maxquant.org/download_asset/maxquant/latest
-- Install dotnet: `sudo snap install dotnet-sdk --classic`
+- Install dotnet: https://abhisheksubbu.github.io/dotnet-core-install-ubuntu-20-04-lts/
 
 
