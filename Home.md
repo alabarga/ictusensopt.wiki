@@ -2,5 +2,12 @@
 
 ## Prepare MaxQuant environment
 
-- Install Mono: https://www.mono-project.com/download/stable/#download-lin
+Some help:
+- http://www.coxdocs.org/doku.php?id=maxquant:common:download_and_installation
+- https://atchen.me/research/2019/03/21/mq-linux.html
+
+### Install instructions:
+- Download latest MaxQuant version: https://maxquant.org/download_asset/maxquant/latest
+- Install dotnet: `sudo snap install dotnet-sdk --classic`
+
 
