@@ -9,6 +9,11 @@ Some help:
 - Install dotnet: https://abhisheksubbu.github.io/dotnet-core-install-ubuntu-20-04-lts/
 - Create a param file: `/usr/bin/dotnet ~/Apps/MaxQuant_2.1.3.0/bin/MaxQuantCmd.exe - create new_mqpar.xml`
 
+### Tutorial
+
+- https://training.galaxyproject.org/training-material/topics/proteomics/tutorials/maxquant-label-free/tutorial.html
+- Data: https://zenodo.org/record/3774452#.YvNQy2HMJH4
+
 
 - Download FASTA reference: 
   - https://www.uniprot.org/help/downloads
