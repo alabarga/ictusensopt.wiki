@@ -12,3 +12,5 @@ Some help:
 - Create a param file: `/usr/bin/dotnet ~/Apps/MaxQuant_2.1.3.0/bin/MaxQuantCmd.exe - create new_mqpar.xml`
 
 
+- Download FASTA reference: https://www.uniprot.org/help/downloads
+
