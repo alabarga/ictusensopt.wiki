@@ -4,8 +4,8 @@
 - https://pypi.org/project/methylsuite/
 
 ## Tutorial
-
-- https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147391
+- https://life-epigenetics-methylprep.readthedocs-hosted.com/en/latest/docs/general_walkthrough.html
+- Data: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147391
 
 ## Data
 
