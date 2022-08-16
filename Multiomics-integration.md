@@ -21,3 +21,5 @@ R: https://github.com/Shamir-Lab/Multi-Omics-Cancer-Benchmark/
 - https://github.com/waninisar/iMTF-GRN
 
 - https://github.com/ncmfsrc/ncmf
+
+- https://github.com/bioFAM/mofapy2
