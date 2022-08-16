@@ -9,5 +9,13 @@ https://academic.oup.com/nar/article/46/20/10546/5123392
 
 Data: http://acgt.cs.tau.ac.il/multi_omic_benchmark/download.html
 
+R: https://github.com/Shamir-Lab/Multi-Omics-Cancer-Benchmark/
 
-MSNE: https://github.com/GaoLabXDU/MSNE
+
+### Python libraries
+
+- https://github.com/GaoLabXDU/MSNE
+
+- https://github.com/mims-harvard/scikit-fusion
+
+- https://github.com/waninisar/iMTF-GRN
