@@ -8,6 +8,11 @@ Some help:
 - https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine
 - https://computingforgeeks.com/install-virtualbox-6-on-ubuntu-linux/
 
+
+```
+gpg --show-keys /etc/apt/trusted.gpg.d/oracle_vbox.gpg
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 7B0FAB3A13B907435925D9C954422A4B98AB5139
+```
 ### Install instructions:
 - Download latest MaxQuant version: https://maxquant.org/download_asset/maxquant/latest
 - Older versions: https://drive.google.com/drive/folders/1Ja9iaCQ6mM66VQEeaS36hqq77bnsmxQF
