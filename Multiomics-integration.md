@@ -23,3 +23,5 @@ R: https://github.com/Shamir-Lab/Multi-Omics-Cancer-Benchmark/
 - https://github.com/ncmfsrc/ncmf
 
 - https://github.com/bioFAM/mofapy2
+
+- https://github.com/glasgowcompbio/pyMultiOmics
