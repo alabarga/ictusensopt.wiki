@@ -4,6 +4,10 @@ Some help:
 - http://www.coxdocs.org/doku.php?id=maxquant:common:download_and_installation
 - https://atchen.me/research/2019/03/21/mq-linux.html
 
+### Install Windows VM
+- https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine
+- https://computingforgeeks.com/install-virtualbox-6-on-ubuntu-linux/
+
 ### Install instructions:
 - Download latest MaxQuant version: https://maxquant.org/download_asset/maxquant/latest
 - Older versions: https://drive.google.com/drive/folders/1Ja9iaCQ6mM66VQEeaS36hqq77bnsmxQF
