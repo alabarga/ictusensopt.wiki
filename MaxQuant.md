@@ -16,7 +16,8 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 7B0FAB3A13B9074359
 ### Install instructions:
 - Download latest MaxQuant version: https://maxquant.org/download_asset/maxquant/latest
 - Older versions: https://drive.google.com/drive/folders/1Ja9iaCQ6mM66VQEeaS36hqq77bnsmxQF
-- Install dotnet: https://abhisheksubbu.github.io/dotnet-core-install-ubuntu-20-04-lts/
+- Install dotnet (Ubuntu 20.04): https://abhisheksubbu.github.io/dotnet-core-install-ubuntu-20-04-lts/
+- Install dotnet (Ubuntu 22.04): https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2204
 - Create a param file: `/usr/bin/dotnet ~/Apps/MaxQuant_2.1.3.0/bin/MaxQuantCmd.exe - create new_mqpar.xml`
 
 ### Tutorial
